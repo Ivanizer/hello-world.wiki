@@ -64,7 +64,7 @@ La Raza Humana esta llena de podredumbre y de basura. Que solo intenta mostrar d
 <h1>Cultura</h1>
 </center>
 
-<span><img class="florero" src="https://www.google.com.co/search?biw=1280&bih=638&tbm=isch&sa=1&ei=9QwFW8C7OsLvzgKk1LaADg&q=paisajes+cotidianas&oq=paisajes+cotidianas&gs_l=img.3...5170.14468.0.14902.16.13.0.0.0.0.257.1652.1j8j2.11.0....0...1c.1.64.img..5.4.755...0j0i30k1j0i7i30k1j0i8i7i30k1.0.TKTfZPGXcVQ#imgrc=tikpkqbiSBpwQM:" alt="la Tristeza Humana"/>
+<span><img class="florero" src="http://www.arquine.com/paisajes-cotidianos/" alt="la Tristeza Humana"/>
 
 <p>
 La "Cultura",viendose como en realidad es, es solo un reducto de lo que se puede llamar "Sociedad".
